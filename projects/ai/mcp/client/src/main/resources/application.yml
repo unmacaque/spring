@@ -15,6 +15,7 @@ spring:
           connections:
             server:
               url: http://localhost:8180/mcp
+              protocol: modern
 
 management:
   endpoints:

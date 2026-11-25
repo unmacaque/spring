@@ -3,7 +3,6 @@ package com.gmail.unmacaque.spring.ai.chat.web;
 import org.junit.jupiter.api.Test;
 import org.mockito.Answers;
 import org.springframework.ai.chat.client.ChatClient;
-import org.springframework.ai.chat.memory.ChatMemory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
@@ -23,9 +22,6 @@ class AiControllerTest {
 
 	@MockitoBean(answers = Answers.RETURNS_DEEP_STUBS)
 	private ChatClient.Builder chatClientBuilder;
-
-	@MockitoBean
-	private ChatMemory chatMemory;
 
 	@Test
 	void testGenerate() throws Exception {
